@@ -1,1 +1,2 @@
-Gold Broadsword
+## Weapons
+[<img align="left" width="40" height="40" src="https://static.wikia.nocookie.net/terraria_gamepedia/images/1/11/Gold_Broadsword.png/revision/latest?cb=20221122020904&format=original">](https://terraria.fandom.com/wiki/Gold_Broadsword) **Gold Broadsword**
