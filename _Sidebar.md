@@ -1,1 +1,1 @@
-sexo
+[Pre‐Boss](https://github.com/piraloco/terraria-class-progression-guide/wiki/Pre%E2%80%90Boss)
