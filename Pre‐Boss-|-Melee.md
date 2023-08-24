@@ -121,3 +121,54 @@
 
 
 ![](data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/wcAAwAB/ejy8jEAAAAASUVORK5CYII=)
+
+
+
+<!-- RALLY -->
+
+## ![image](https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/d5e5693d-b74f-495d-a0c9-b10937eabb06) <a href=https://terraria.fandom.com/wiki/Rally> <img align=center src=https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/263b2961-9487-4ecf-bd90-81223f57cc02> </a>
+
+
+![image](https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/4654fb04-46b5-4bb8-8c34-57df9c1e4dc0)
+<img width=200 align=right src=https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/ab8f0c88-275d-488f-90b5-738a68399150) >
+
+![](data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/wcAAwAB/ejy8jEAAAAASUVORK5CYII=)
+
+
+
+<!-- AMAZON -->
+
+## __★__ ![image](https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/d134c601-d301-4756-aebb-75c16a8a3dd5) __*__ <a href=https://terraria.fandom.com/wiki/Amazon> <img align=center src=https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/a5fe8ebf-1a23-4146-be86-ec8b4d39a49f> </a>
+
+
+![image](https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/0143f870-6a92-4d0f-a9ca-4170090fb806)
+<img width=200 align=right src=https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/2ca58621-6ad5-4583-b5fa-80af43435edb) >
+
+
+![](data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/wcAAwAB/ejy8jEAAAAASUVORK5CYII=)
+
+
+
+<!-- STORM SPEAR -->
+
+## __★__ ![image](https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/25721076-a0e3-424f-bf97-0b13ce9e0c8a) <a href=https://terraria.fandom.com/wiki/Storm_Spear> <img align=center src=https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/11598668-cce5-481e-840b-dfa889c6cebe> </a>
+
+
+![image](https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/e0993086-59ef-481e-a916-b81a525663d3)
+<img width=200 align=right src=https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/04b25107-99f5-47f7-b408-e47eae9f7459) >
+
+
+![](data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/wcAAwAB/ejy8jEAAAAASUVORK5CYII=)
+
+
+
+<!-- ENCHANTED BOOMERANG -->
+
+## ![image](https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/692838fb-c741-4c1d-8085-4717a618b705) <a href=https://terraria.fandom.com/wiki/Enchanted_Boomerang> <img align=center src=https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/2fc0d029-62ad-45a9-91ef-657482d6ee83> </a>
+
+
+![image](https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/c79691fc-a786-4ff5-8edf-e62c4a85c0de)
+<img width=200 align=right src=https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/bb1a4999-1be8-4d55-a3c1-fcfc859517f0) >
+
+
+![](data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/wcAAwAB/ejy8jEAAAAASUVORK5CYII=)
