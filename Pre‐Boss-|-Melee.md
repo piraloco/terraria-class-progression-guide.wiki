@@ -12,7 +12,7 @@
 ## ![image](https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/7672230a-05f5-4c94-9529-219f36503d58) <a href=https://terraria.fandom.com/wiki/Gold_Broadsword> <img align=center src=https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/8e6de368-72e4-4b46-8203-b2b5dd00617e> </a>
 
 
-![image](https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/1797f985-6f2b-4a32-9696-c3d8bc078dfb)
+![image](https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/6c9b01f7-721d-410a-adde-1f10efb84797)
 <img width=200 align=right src=https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/baff1b6b-65e1-46a9-9272-0b26150b5221) >
 
 
@@ -23,7 +23,7 @@
 ## ![image](https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/218c422c-3fc9-4cbe-aaaf-0706862946c3) <a href=https://terraria.fandom.com/wiki/Platinum_Broadsword> <img align=center src=https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/b276a0c2-2fff-4ae4-8b70-77f2412fdf32> </a>
 
 
-![image](https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/0c1d6147-7d2a-411b-a6a6-7e00270a4f9a)
+![image](https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/5286a67c-0866-425e-9a60-202ff859f757)
 <img width=200 align=right src=https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/77aab089-6584-4472-afc6-8830db02b8dd) >
 
 ![](data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/wcAAwAB/ejy8jEAAAAASUVORK5CYII=) 
@@ -34,7 +34,7 @@
 
 ## ![image](https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/31ad84ba-356c-46c7-a4b5-112f9b825079) <a href=https://terraria.fandom.com/wiki/Mandible_Blade> <img align=center src=https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/eb2534f2-d469-4c34-bed5-dfa70dc99be7> </a>
 
-![image](https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/1797f985-6f2b-4a32-9696-c3d8bc078dfb)
+![image](https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/6c9b01f7-721d-410a-adde-1f10efb84797)
 <img width=200 align=right src=https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/d56fc293-4131-4b9c-9a5e-4b288f45986f) >
 
 ![](data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/wcAAwAB/ejy8jEAAAAASUVORK5CYII=)
@@ -46,7 +46,7 @@
 ## ![image](https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/60fe24e3-9df4-4faa-90d5-8a5e52bccec7) __*__ <a href=https://terraria.fandom.com/wiki/Katana> <img align=center src=https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/a2886ecd-319c-4bc0-a073-1f6733862f42> </a>
 
 
-![image](https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/2e55948c-97fe-4435-8dd3-318dd65a8c61)
+![image](https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/1d0d692b-f31c-4c0c-8d6e-e3f2f3febd1b)
 <img width=200 align=right src=https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/7d50cc69-4206-4429-afa2-5dd1044b9a93) >
 
 
@@ -59,7 +59,7 @@
 ## ![image](https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/cb04f77b-9314-4b6f-9d31-daace9ee3048) <a href=https://terraria.fandom.com/wiki/Ice_Blade> <img align=center src=https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/be1d95c1-42c9-4c11-b6e4-21cdc7551745> </a>
 
 
-![image](https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/699008ea-fe28-40fa-b682-d03fadeff617)
+![image](https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/7cb60a59-521c-47b2-82f2-c50ce3d5a1df)
 <img width=200 align=right src=https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/4ea5e4d3-b609-4174-a264-90b44fb7cf05) >
 
 
@@ -112,7 +112,7 @@
 
 <!-- BLADE OF GRASS -->
 
-## ![image](https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/8fd375df-2316-4deb-94c4-9bfe57ca03c5) <a href=https://terraria.fandom.com/wiki/Blade_of_Grass> <img align=center src=https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/bdbb6586-e3e3-4c79-af08-4da51dc1ef5d> </a>
+## __★__ ![image](https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/8fd375df-2316-4deb-94c4-9bfe57ca03c5) __*__ <a href=https://terraria.fandom.com/wiki/Blade_of_Grass> <img align=center src=https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/bdbb6586-e3e3-4c79-af08-4da51dc1ef5d> </a>
 
 
 
