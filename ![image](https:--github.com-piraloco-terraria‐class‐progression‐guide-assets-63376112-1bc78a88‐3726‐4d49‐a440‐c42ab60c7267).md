@@ -1,6 +1,7 @@
 ## ![image](https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/0d99fa05-1398-482c-a73c-22ea99ce46e6)
 
 
+
 ![image](https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/f588c12a-4891-4753-a3c8-7c1d84d22bd4)  
 ![image](https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/b353a587-ee08-44ed-aadf-3a8a732989a0)
 
