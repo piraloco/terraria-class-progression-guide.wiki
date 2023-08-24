@@ -3,7 +3,7 @@
 
 
 ![image](https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/f588c12a-4891-4753-a3c8-7c1d84d22bd4)  
-![image](https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/b353a587-ee08-44ed-aadf-3a8a732989a0)
+![image](https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/2bc50010-6b6b-4991-9eba-b0a03b544faa)
 
 ![](data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/wcAAwAB/ejy8jEAAAAASUVORK5CYII=)
 
@@ -169,6 +169,34 @@
 
 ![image](https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/c79691fc-a786-4ff5-8edf-e62c4a85c0de)
 <img width=200 align=right src=https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/bb1a4999-1be8-4d55-a3c1-fcfc859517f0) >
+
+
+![](data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/wcAAwAB/ejy8jEAAAAASUVORK5CYII=)
+
+
+
+<!-- SHROOMERANG -->
+
+## ![image](https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/4892c739-07f8-4895-84b9-cca4034291e2) <a href=https://terraria.fandom.com/wiki/Shroomerang> <img align=center src=https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/15ff95bb-2e36-48b2-bb72-70c3ca6541ee> </a>
+
+
+![image](https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/c6851e94-db5e-4417-9e9e-56b082ed82e7)
+<img width=200 align=right src=https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/a57c48c7-9cf3-42c6-b9e4-76c7ee8151ce) >
+
+
+![](data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/wcAAwAB/ejy8jEAAAAASUVORK5CYII=)
+
+
+
+<!-- ICE BOOMERANG -->
+
+## ![image](https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/385c56ec-634e-4325-a627-45e97af1dc61) <a href=https://terraria.fandom.com/wiki/Ice_Boomerang> <img align=center src=https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/94b386b5-9c47-40e3-b49d-a78bc60b5ff2> </a>
+
+
+![image](https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/e0bc49d8-bd67-4177-8275-155215283e91)  
+![image](https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/f4763e5f-d50e-4c7a-b969-d56331b89595)
+
+<img width=200 align=right src=https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/a57c48c7-9cf3-42c6-b9e4-76c7ee8151ce) >
 
 
 ![](data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/wcAAwAB/ejy8jEAAAAASUVORK5CYII=)
