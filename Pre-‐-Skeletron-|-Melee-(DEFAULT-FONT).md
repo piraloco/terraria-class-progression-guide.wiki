@@ -1,9 +1,12 @@
 # Weapons
 
+![](data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/wcAAwAB/ejy8jEAAAAASUVORK5CYII=)
+
 ***
 
 ## Starfury <a href=https://terraria.fandom.com/wiki/Starfury> <img align=left src=https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/c6ade381-d36f-41a7-8f04-76cd6a6363b9> </a>
 
+<img width=10% src=https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/2087e262-fcb8-40d1-ba1d-6133238e6edc>
 
 
 ### Sword 
@@ -19,7 +22,6 @@
 * `4%` _Critical Strike chance_  
 * `1.5s` _Cooldown_
 
-<img align=right width=345 src=https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/2087e262-fcb8-40d1-ba1d-6133238e6edc>
 
 ***
 
