@@ -173,7 +173,26 @@ Lead Anvil
 
 ![]()
 
+
+<img align=left height=50 src=https://static.wikia.nocookie.net/terraria_gamepedia/images/a/ad/Frostburn_Arrow.png/revision/latest>
+
 ## Frostburn Arrow
 
-<img align=left height=40 src=https://static.wikia.nocookie.net/terraria_gamepedia/images/a/ad/Frostburn_Arrow.png/revision/latest>
+### Crafting
 
+* `10x` <img align=center height=30 src=https://static.wikia.nocookie.net/terraria_gamepedia/images/f/ff/Wooden_Arrow.png/revision/latest> **Wooden Arrow**  
+  `1x` <img align=center height=20 src=https://static.wikia.nocookie.net/terraria_gamepedia/images/1/10/Ice_Torch.png/revision/latest> **Ice Torch** 
+   
+  _By Hand_
+
+### Statistics
+
+* `7` _Damage_
+* `3.75` _Velocity_
+
+### Debuffs
+
+* <img align=center height=30 src=https://static.wikia.nocookie.net/terraria_gamepedia/images/d/dc/Frostburn.png/revision/latest> **Frostburn**
+  * `3s` _Duration_
+  * `33.3%` _Chance_
+  * _It's either really hot or really cold. Either way it REALLY hurts_
