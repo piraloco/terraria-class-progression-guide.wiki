@@ -65,8 +65,37 @@
 * `60` _Damage per Second_  
 * `4%` _Critical Strike chance_  
 * `Very Slow`
-* Has a `50%` to light enemies on fire for `3s`
+* _Has a_ `50%` _to light enemies on fire for_ `3s`
 
 <!-- ITEM SHOWCASE -->  <img align=center width=400 src=https://static.wikia.nocookie.net/terraria_gamepedia/images/4/4c/Fiery_Greatswords%28demo%29.gif/revision/latest>
+
+***
+
+
+
+
+
+<!-- |||FLAMARANG||| -->
+
+<!-- ITEM IMAGE -->  <a href=https://terraria.fandom.com/wiki/Flamarang> <img height=50 align=left src=https://static.wikia.nocookie.net/terraria_gamepedia/images/b/b8/Flamarang.png/revision/latest> </a>
+
+## Flamarang
+
+### Statistics
+
+* `49` _Melee damage_  
+* `153` _Damage per Second_  
+* `4%` _Critical Strike chance_  
+* `Very Fast`
+* `14` _Velocity_
+
+### Debuffs
+
+#### <img width=25 align=left src=https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/06a7acb2-2ade-4909-af20-68c8db2786d6>On Fire!
+* `3s` _Duration_
+* `50%` _Chance_
+* _Slowly losing life_
+
+<!-- ITEM SHOWCASE -->  <img align=center width=400 src=https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/7baa9009-5794-48a3-a313-782da6bf6c46>
 
 ***
