@@ -19,7 +19,7 @@
 * `4%` _Critical Strike chance_  
 * `1.5s` _Cooldown_
 
-<img align=center width=400 src=https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/2087e262-fcb8-40d1-ba1d-6133238e6edc>
+<img align=center width=300 src=https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/2087e262-fcb8-40d1-ba1d-6133238e6edc>
 
 ***
 
