@@ -33,4 +33,4 @@
 * `4%` _Critical Strike chance_  
 * `Very Fast`
 
-<img align=center width=10.5% src=https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/b0bff922-309e-4ff0-8844-4ee1feead8f2>
+<img align=center width=400 src=https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/b0bff922-309e-4ff0-8844-4ee1feead8f2>
