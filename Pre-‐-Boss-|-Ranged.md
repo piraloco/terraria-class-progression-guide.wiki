@@ -1,6 +1,10 @@
 # Weapons
 
+![]()
+
 ***
+
+![]()
 
 <a href=https://terraria.fandom.com/wiki/Gold_Bow> <img align=left height=50 src=https://static.wikia.nocookie.net/terraria_gamepedia/images/f/ff/Gold_Bow.png/revision/latest> </a>
 
@@ -29,11 +33,11 @@ Lead Anvil
 
 <a href=https://terraria.fandom.com/wiki/Gold_Bow> <img width=400 align=center src=https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/2d7f2e69-4305-4eac-8249-b41b59519c2d> </a>
 
+![]()
+
 ***
 
-
-
-
+![]()
 
 <a href=https://terraria.fandom.com/wiki/Platinum_Bow> <img align=left height=50 src=https://static.wikia.nocookie.net/terraria_gamepedia/images/d/db/Platinum_Bow.png/revision/latest> </a>
 
@@ -54,12 +58,93 @@ Lead Anvil
 
 ### Statistics
 
-* `11` _Ranged damage_
-* `26` _Damage per Second_
+* `13` _Ranged damage_
+* `32` _Damage per Second_
 * `4%` _Critical Strike chance_
 * `6.6` _Velocity_
-* `Average`
+* `Fast`
 
-<a href=https://terraria.fandom.com/wiki/Gold_Bow> <img width=400 align=center src=https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/2d7f2e69-4305-4eac-8249-b41b59519c2d> </a>
+<a href=https://terraria.fandom.com/wiki/Platinum_Bow> <img width=400 align=center src=https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/498ea89b-c70a-41bd-a9c0-b9052e49a229> </a>
+
+![]()
 
 ***
+
+![]()
+
+<a href=https://terraria.fandom.com/wiki/Blood_Rain_Bow> <img align=left height=50 src=https://static.wikia.nocookie.net/terraria_gamepedia/images/1/1e/Blood_Rain_Bow.png/revision/latest> </a>
+
+## Blood Rain Bow *
+
+### Obtaining
+
+* <a href=https://terraria.fandom.com/wiki/Wandering_Eye_Fish> <img align=center height=30 src=https://static.wikia.nocookie.net/terraria_gamepedia/images/5/53/Wandering_Eye_Fish.png/revision/latest> </a>
+**Wandering Eye Fish** (12.5%)
+
+* <a href=https://terraria.fandom.com/wiki/Zombie_Merman> <img align=center height=30 src=https://static.wikia.nocookie.net/terraria_gamepedia/images/d/d9/Zombie_Merman.png/revision/latest> </a>
+**Zombie Merman** (12.5%)
+
+### Statistics
+
+* `28` _Ranged damage_
+* `92` _Damage per Second_
+* `4%` _Critical Strike chance_
+* `18` _Velocity_ <sub>(not affected by ammo)</sub>
+* `Very Fast`
+
+<a href=https://terraria.fandom.com/wiki/Blood_Rain_Bow> <img width=400 align=center src=https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/edb4caf8-b2fb-41ac-8e45-64dc2c6e19eb> </a>
+
+![]()
+
+***
+
+![]()
+
+<a href=https://terraria.fandom.com/wiki/Snowball_Cannon> <img align=left height=50 src=https://static.wikia.nocookie.net/terraria_gamepedia/images/c/cd/Snowball_Cannon.png/revision/latest> </a>
+
+## Snowball Cannon
+
+### Obtaining
+
+* <a href=https://terraria.fandom.com/wiki/Frozen_Chest> <img align=center height=30 src=https://static.wikia.nocookie.net/terraria_gamepedia/images/b/b4/Frozen_Chest.png/revision/latest> </a>
+**Frozen Chest** (15.5%)
+
+### Statistics
+
+* `10` _Ranged damage_
+* `33` _Damage per Second_
+* `4%` _Critical Strike chance_
+* `11` _Velocity_
+* `Very Fast`
+
+<a href=https://terraria.fandom.com/wiki/Snowball_Cannon> <img width=400 align=center src=https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/6b048156-46e5-422d-bef0-14ab139288d3> </a>
+
+![]()
+
+***
+
+![]()
+
+<a href=https://terraria.fandom.com/wiki/Minishark> <img align=left height=50 src=https://static.wikia.nocookie.net/terraria_gamepedia/images/c/cd/Snowball_Cannon.png/revision/latest> </a>
+
+## Snowball Cannon
+
+### Obtaining
+
+* <a href=https://terraria.fandom.com/wiki/Frozen_Chest> <img align=center height=30 src=https://static.wikia.nocookie.net/terraria_gamepedia/images/b/b4/Frozen_Chest.png/revision/latest> </a>
+**Frozen Chest** (15.5%)
+
+### Statistics
+
+* `10` _Ranged damage_
+* `33` _Damage per Second_
+* `4%` _Critical Strike chance_
+* `11` _Velocity_
+* `Very Fast`
+
+<a href=https://terraria.fandom.com/wiki/Snowball_Cannon> <img width=400 align=center src=https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/6b048156-46e5-422d-bef0-14ab139288d3> </a>
+
+![]()
+
+***
+
