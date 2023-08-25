@@ -2,7 +2,7 @@
 
 ![](data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/wcAAwAB/ejy8jEAAAAASUVORK5CYII=)
 
-
+***
 
 
 <!-- |||STARFURY||| -->
@@ -156,6 +156,8 @@
 
 # Accessories
 
+***
+
 <!-- |||ANY COUNTERWEIGHT||| -->
 
 <!-- ITEM IMAGE -->  <a href=https://terraria.fandom.com/wiki/Counterweights> <img height=40 align=left src=https://static.wikia.nocookie.net/terraria_gamepedia/images/7/73/Red_Counterweight.png/revision/latest> </a>
@@ -179,6 +181,20 @@
 * _Increases yoyo range_
 
 ***
+
+
+<!-- |||FERAL CLAWS||| -->
+
+<!-- ITEM IMAGE -->  <a href=https://terraria.fandom.com/wiki/Feral_Claws> <img height=40 align=left src=https://static.wikia.nocookie.net/terraria_gamepedia/images/9/9d/Feral_Claws.png/revision/latest> </a>
+
+## Feral Claws
+
+### Statistics
+
+* `+10%` _Melee attack speed_
+
+***
+
 
 <!-- |||MAGMA STONE||| -->
 
