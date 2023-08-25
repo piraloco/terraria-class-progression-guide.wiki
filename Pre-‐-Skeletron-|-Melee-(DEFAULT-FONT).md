@@ -91,10 +91,10 @@
 
 ### Debuffs
 
-#### <img width=25 align=left src=https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/06a7acb2-2ade-4909-af20-68c8db2786d6>On Fire!
-* `3s` _Duration_
-* `50%` _Chance_
-* _Slowly losing life_
+* <a href=https://terraria.fandom.com/wiki/On_Fire!> <img width=20 align=left src=https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/06a7acb2-2ade-4909-af20-68c8db2786d6> </a> On Fire!
+  * `3s` _Duration_
+  * `50%` _Chance_
+  * _Slowly losing life_
 
 <!-- ITEM SHOWCASE -->  <img align=center width=400 src=https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/7baa9009-5794-48a3-a313-782da6bf6c46>
 
