@@ -5,8 +5,6 @@
 
 
 
-
-***
 <!-- |||STARFURY||| -->
 
 <!-- Item Image -->  <a href=https://terraria.fandom.com/wiki/Starfury> <img align=left src=https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/c6ade381-d36f-41a7-8f04-76cd6a6363b9> </a>
