@@ -1,3 +1,7 @@
+# Index
+
+* [Weapons]()
+
 # Weapons
 
 ![]()
@@ -125,26 +129,48 @@ Lead Anvil
 
 ![]()
 
-<a href=https://terraria.fandom.com/wiki/Minishark> <img align=left height=50 src=https://static.wikia.nocookie.net/terraria_gamepedia/images/c/cd/Snowball_Cannon.png/revision/latest> </a>
+<a href=https://terraria.fandom.com/wiki/Minishark> <img align=left height=50 src=https://static.wikia.nocookie.net/terraria_gamepedia/images/9/96/Minishark.png/revision/latest> </a>
 
-## Snowball Cannon
+## Minishark *
 
 ### Obtaining
 
-* <a href=https://terraria.fandom.com/wiki/Frozen_Chest> <img align=center height=30 src=https://static.wikia.nocookie.net/terraria_gamepedia/images/b/b4/Frozen_Chest.png/revision/latest> </a>
-**Frozen Chest** (15.5%)
+* <a href=https://terraria.fandom.com/wiki/Arms_Dealer> <img align=center height=30 src=https://static.wikia.nocookie.net/terraria_gamepedia/images/9/9e/Arms_Dealer.png/revision/latest> </a>
+**Arms Dealer** (Sold for 35 <img src=https://static.wikia.nocookie.net/terraria_gamepedia/images/b/b0/Gold_Coin.gif/revision/latest>)
 
 ### Statistics
 
-* `10` _Ranged damage_
-* `33` _Damage per Second_
+* `6` _Ranged damage_
+* `47` _Damage per Second_
 * `4%` _Critical Strike chance_
-* `11` _Velocity_
-* `Very Fast`
+* `7` _Velocity_
+* `Insanely Fast`  
+* `33%` _Chance to not consume ammo_
 
-<a href=https://terraria.fandom.com/wiki/Snowball_Cannon> <img width=400 align=center src=https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/6b048156-46e5-422d-bef0-14ab139288d3> </a>
+<a href=https://terraria.fandom.com/wiki/Snowball_Cannon> <img width=400 align=center src=https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/e1629224-e366-4bd0-a83a-2d12db825c4e> </a>
+
+![]()  
+![]()  
+![]()  
+![]()  
+![]()  
+![]()  
+![]()  
+![]()  
+![]()  
+![]()  
+
+***
+
+# Ammunition
 
 ![]()
 
 ***
+
+![]()
+
+## Frostburn Arrow
+
+<img align=left height=40 src=https://static.wikia.nocookie.net/terraria_gamepedia/images/a/ad/Frostburn_Arrow.png/revision/latest>
 
