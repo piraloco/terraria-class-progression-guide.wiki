@@ -38,7 +38,7 @@
 
 <!-- ITEM IMAGE -->  <a href=https://terraria.fandom.com/wiki/Phaseblades> <img align=left src=https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/56c12949-e5d6-402a-9d75-94490961c4a7> </a>
 
-## Any Phaseblade 
+## Any Phaseblade __★__
 
 
 * `26` _Melee damage_  
@@ -79,15 +79,15 @@
 
 <!-- ITEM IMAGE -->  <a href=https://terraria.fandom.com/wiki/Flamarang> <img height=50 align=left src=https://static.wikia.nocookie.net/terraria_gamepedia/images/b/b8/Flamarang.png/revision/latest> </a>
 
-## Flamarang
+## Flamarang __★__
 
 ### Statistics
 
 * `49` _Melee damage_  
 * `153` _Damage per Second_  
 * `4%` _Critical Strike chance_  
-* `Very Fast`
 * `14` _Velocity_
+* `Very Fast`
 
 ### Debuffs
 
