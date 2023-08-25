@@ -99,3 +99,43 @@
 <!-- ITEM SHOWCASE -->  <img align=center width=400 src=https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/7baa9009-5794-48a3-a313-782da6bf6c46>
 
 ***
+
+![](data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/wcAAwAB/ejy8jEAAAAASUVORK5CYII=)
+
+![](data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/wcAAwAB/ejy8jEAAAAASUVORK5CYII=)
+
+![](data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/wcAAwAB/ejy8jEAAAAASUVORK5CYII=)
+
+![](data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/wcAAwAB/ejy8jEAAAAASUVORK5CYII=)
+
+![](data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/wcAAwAB/ejy8jEAAAAASUVORK5CYII=)
+
+
+
+***
+
+<!-- |||MOLTEN ARMOR||| -->
+
+<!-- ITEM IMAGE -->  <a href=https://terraria.fandom.com/wiki/Molten_armor> <img height=50 align=left src=https://static.wikia.nocookie.net/terraria_gamepedia/images/f/f1/Molten_armor.png/revision/latest> </a>
+
+## Molten Armor __★__
+
+### Statistics
+
+* <img height=20 align=left src=https://static.wikia.nocookie.net/terraria_gamepedia/images/d/d8/Molten_Helmet.png/revision/latest>**Molten Helmet**
+  * `8` _Defense_  
+  * _7% increased melee critical strike chance_
+
+* <img height=20 align=left src=https://static.wikia.nocookie.net/terraria_gamepedia/images/3/35/Molten_Breastplate.png/revision/latest>**Molten Breastplate**
+  * `9` _Defense_  
+  * _7% increased melee critical strike chance_
+
+* <img height=20 align=left src=https://static.wikia.nocookie.net/terraria_gamepedia/images/7/75/Molten_Greaves.png/revision/latest>**Molten Greaves**
+  * `8` _Defense_  
+  * _7% increased melee critical strike chance_
+
+### Full Set Bonus
+  * `+10%` _Melee damage_
+  * _Immunity to fire_
+
+***
