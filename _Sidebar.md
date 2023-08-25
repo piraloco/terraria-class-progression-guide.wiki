@@ -1,9 +1,11 @@
 <details>
   <summary>Pre-Boss</summary>
-  
   [Melee](https://github.com/piraloco/terraria-class-progression-guide/wiki/Pre‐Boss-%7C-Melee)
+</details>
 
+
+
+<details>
   <summary>Pre-Skeletron</summary>
-  
   [Melee](https://github.com/piraloco/terraria-class-progression-guide/wiki/Pre-‐-Skeletron-%7C-Melee-(DEFAULT-FONT))
 </details>
