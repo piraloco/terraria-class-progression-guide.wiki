@@ -1,6 +1,9 @@
 # Index
 
-* [Weapons]()
+1. [Weapons](https://github.com/piraloco/terraria-class-progression-guide/wiki/Pre-‐-Boss-%7C-Ranged#weapons)
+2. [Ammunition](https://github.com/piraloco/terraria-class-progression-guide/wiki/Pre-‐-Boss-%7C-Ranged#ammunition)
+3. [Armor](https://github.com/piraloco/terraria-class-progression-guide/wiki/Pre-‐-Boss-%7C-Ranged#armor)
+4. [Potions](https://github.com/piraloco/terraria-class-progression-guide/wiki/Pre-‐-Boss-%7C-Ranged#potions)
 
 # Weapons
 
