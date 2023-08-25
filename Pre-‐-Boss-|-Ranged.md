@@ -5,6 +5,10 @@
 3. [Armor](https://github.com/piraloco/terraria-class-progression-guide/wiki/Pre-‐-Boss-%7C-Ranged#armor)
 4. [Potions](https://github.com/piraloco/terraria-class-progression-guide/wiki/Pre-‐-Boss-%7C-Ranged#potions)
 
+<!-- ================================================================================================================================================ -->
+<!-- ============================================================  W  E  A  P  O  N  S  ============================================================= -->
+<!-- ================================================================================================================================================ -->
+
 # Weapons
 
 ![]()
@@ -12,6 +16,10 @@
 ***
 
 ![]()
+
+
+
+<!-- ======================================================================================================================   G O L D   B O W   ===== -->
 
 <a href=https://terraria.fandom.com/wiki/Gold_Bow> <img align=left height=50 src=https://static.wikia.nocookie.net/terraria_gamepedia/images/f/ff/Gold_Bow.png/revision/latest> </a>
 
@@ -43,6 +51,10 @@ Lead Anvil
 ![]()
 
 ***
+
+
+
+<!-- ==============================================================================================================   P L A T I N U M   B O W   ===== -->
 
 ![]()
 
@@ -79,6 +91,9 @@ Lead Anvil
 
 ![]()
 
+
+<!-- ==========================================================================================================   B L O O D   R A I N   B O W   ===== -->
+
 <a href=https://terraria.fandom.com/wiki/Blood_Rain_Bow> <img align=left height=50 src=https://static.wikia.nocookie.net/terraria_gamepedia/images/1/1e/Blood_Rain_Bow.png/revision/latest> </a>
 
 ## Blood Rain Bow *
@@ -107,6 +122,10 @@ Lead Anvil
 
 ![]()
 
+
+
+<!-- ========================================================================================================   S N O W B A L L   C A N N O N   ===== -->
+
 <a href=https://terraria.fandom.com/wiki/Snowball_Cannon> <img align=left height=50 src=https://static.wikia.nocookie.net/terraria_gamepedia/images/c/cd/Snowball_Cannon.png/revision/latest> </a>
 
 ## Snowball Cannon
@@ -131,6 +150,10 @@ Lead Anvil
 ***
 
 ![]()
+
+
+
+<!-- ====================================================================================================================   M I N I S H A R K   ===== -->
 
 <a href=https://terraria.fandom.com/wiki/Minishark> <img align=left height=50 src=https://static.wikia.nocookie.net/terraria_gamepedia/images/9/96/Minishark.png/revision/latest> </a>
 
@@ -163,6 +186,10 @@ Lead Anvil
 ![]()  
 ![]()  
 
+<!-- ================================================================================================================================================ -->
+<!-- ========================================================  A  M  M  U  N  I  T  I  O  N  ======================================================== -->
+<!-- ================================================================================================================================================ -->
+
 ***
 
 # Ammunition
@@ -173,6 +200,9 @@ Lead Anvil
 
 ![]()
 
+
+
+<!-- ======================================================================================================== F R O S T   B U R N   A R R O W   ===== -->
 
 <img align=left height=50 src=https://static.wikia.nocookie.net/terraria_gamepedia/images/a/ad/Frostburn_Arrow.png/revision/latest>
 
@@ -205,6 +235,11 @@ Lead Anvil
 ![]()
 
 
+
+<!-- ================================================================================================================== U N H O L Y   A R R O W ===== -->
+
+
+
 <img align=left height=50 src=https://static.wikia.nocookie.net/terraria_gamepedia/images/0/03/Unholy_Arrow.png/revision/latest>
 
 ## Unholy Arrow
@@ -235,6 +270,11 @@ Lead Anvil
 ![]()
 
 
+
+<!-- ================================================================================================================ J E S T E R' S   A R R O W ==== -->
+
+
+
 <img align=left height=50 src=https://static.wikia.nocookie.net/terraria_gamepedia/images/2/25/Jester%27s_Arrow.png/revision/latest>
 
 ## Jester's Arrow __★__
@@ -260,4 +300,115 @@ Lead Anvil
 
 ***
 
+![]()
+
+
+
+<!-- ==================================================================================================================== M U S K E T   B A L L ===== -->
+
+
+
+<img align=left height=30 src=https://static.wikia.nocookie.net/terraria_gamepedia/images/f/f2/Musket_Ball.png/revision/latest>
+
+## Musket Ball
+
+![]()
+
+### Obtaining
+
+* <img align=center height=30 src=https://static.wikia.nocookie.net/terraria_gamepedia/images/9/9e/Arms_Dealer.png/revision/latest> **Arms Dealer** (Sold by 7<img align=center src=https://static.wikia.nocookie.net/terraria_gamepedia/images/8/8f/Copper_Coin.gif/revision/latest> each)
+
+* <img align=center height=30 src=https://static.wikia.nocookie.net/terraria_gamepedia/images/4/41/Shadow_Orb_%28placed%29.png/revision/latest> **Shadow Orb** (20%)
+
+* <img align=center height=30 src=https://static.wikia.nocookie.net/terraria_gamepedia/images/d/d2/Crimson_Heart_%28placed%29.png/revision/latest> **Crimson Heart** (20%)
+
+![]()
+
+### Statistics
+
+* `7` Damage
+* `4` Base Velocity
+* `2x` Velocity Multiplier
+
+![]()
+
+***
+
+![]()
+
+
+
+<!-- ================================================================================================================ S I L V E R   B U L L E T ===== -->
+
+
+
+<img align=left height=30 src=https://static.wikia.nocookie.net/terraria_gamepedia/images/0/0f/Silver_Bullet.png/revision/latest>
+
+## Silver Bullet __★__
+
+![]()
+
+### Obtaining
+
+* <img align=center height=30 src=https://static.wikia.nocookie.net/terraria_gamepedia/images/9/9e/Arms_Dealer.png/revision/latest> **Arms Dealer** (Sold by 15<img align=center src=https://static.wikia.nocookie.net/terraria_gamepedia/images/8/8f/Copper_Coin.gif/revision/latest> each in worlds with silver)
+
+### Crafting
+
+* `70x` <img align=center height=20 src=https://static.wikia.nocookie.net/terraria_gamepedia/images/f/f2/Musket_Ball.png/revision/latest> Musket Ball  
+  `1x` <img align=center height=20 src=https://static.wikia.nocookie.net/terraria_gamepedia/images/9/94/Silver_Bar.png/revision/latest> Silver Bar
+
+![]()
+
+### Statistics
+
+* `9` Damage
+* `4.5` Base Velocity
+* `2x` Velocity Multiplier
+
+![]()
+
+***
+
+![]()
+
+
+
+<!-- ============================================================================================================ T U N G S T E N   B U L L E T ===== -->
+
+
+
+<img align=left height=30 src=https://static.wikia.nocookie.net/terraria_gamepedia/images/0/03/Tungsten_Bullet.png/revision/latest>
+
+## Tungsten Bullet __★__
+
+![]()
+
+### Obtaining
+
+* <img align=center height=30 src=https://static.wikia.nocookie.net/terraria_gamepedia/images/9/9e/Arms_Dealer.png/revision/latest> **Arms Dealer** (Sold by 18<img align=center src=https://static.wikia.nocookie.net/terraria_gamepedia/images/8/8f/Copper_Coin.gif/revision/latest> each in worlds with tungsten)
+
+### Crafting
+
+* `70x` <img align=center height=20 src=https://static.wikia.nocookie.net/terraria_gamepedia/images/f/f2/Musket_Ball.png/revision/latest> Musket Ball  
+  `1x` <img align=center height=20 src=https://static.wikia.nocookie.net/terraria_gamepedia/images/f/f3/Tungsten_Bar.png/revision/latest> Tungsten Bar
+
+![]()
+
+### Statistics
+
+* `9` Damage
+* `4.5` Base Velocity
+* `2x` Velocity Multiplier
+
+![]()
+
+***
+
+![]()
+![]()
+![]()
+![]()
+![]()
+
+![]()
 ![]()
