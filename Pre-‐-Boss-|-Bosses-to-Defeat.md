@@ -60,7 +60,7 @@
 
 Use a 
 <a href=https://terraria.fandom.com/wiki/Slime_Crown> 
-<img align=center width=2% src=https://static.wikia.nocookie.net/terraria_gamepedia/images/8/8b/Slime_Crown.png/revision/latest></a> **Slime Crown** anywhere, at any time.
+<img align=center height=2% src=https://static.wikia.nocookie.net/terraria_gamepedia/images/8/8b/Slime_Crown.png/revision/latest></a> **Slime Crown** anywhere, at any time.
 
 
 <!-- ================================================================================================================================================ -->
@@ -170,4 +170,4 @@ Use a
 
 Use a 
 <a href=https://terraria.fandom.com/wiki/Suspicious_Looking_Eye> 
-<img align=center width=2% src=https://static.wikia.nocookie.net/terraria_gamepedia/images/2/24/Suspicious_Looking_Eye.png/revision/latest></a> **Suspicious Looking Eye** anywhere, at night.
+<img align=center height=2% src=https://static.wikia.nocookie.net/terraria_gamepedia/images/2/24/Suspicious_Looking_Eye.png/revision/latest></a> **Suspicious Looking Eye** anywhere, at night.
