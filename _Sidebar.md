@@ -1,5 +1,5 @@
 <details>
-  <summary>Pre-Boss</summary>
+  <summary>__Pre-Boss__</summary>
 
   * [Melee](https://github.com/piraloco/terraria-class-progression-guide/wiki/Pre‐Boss-%7C-Melee)  
   * [Ranged](https://github.com/piraloco/terraria-class-progression-guide/wiki/Pre-%E2%80%90-Boss-%7C-Ranged)
@@ -10,7 +10,7 @@
 
 
 <details>
-  <summary>Pre-Skeletron</summary>
+  <summary>__Pre-Skeletron__</summary>
 
   * [Melee](https://github.com/piraloco/terraria-class-progression-guide/wiki/Pre-‐-Skeletron-%7C-Melee-(DEFAULT-FONT))
 </details>
