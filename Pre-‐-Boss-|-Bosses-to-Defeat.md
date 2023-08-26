@@ -13,7 +13,7 @@
 <summary><h2> First Phase </h2></summary>
 
 <a href=https://terraria.fandom.com/wiki/King_Slime>
-<img align=center width=45% src=https://static.wikia.nocookie.net/terraria_gamepedia/images/9/93/King_Slime.gif/revision/latest>
+<img align=center height=45% src=https://static.wikia.nocookie.net/terraria_gamepedia/images/9/93/King_Slime.gif/revision/latest>
 </a>
 
 &nbsp;
