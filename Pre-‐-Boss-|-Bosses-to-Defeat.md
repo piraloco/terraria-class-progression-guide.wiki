@@ -13,7 +13,7 @@
 <summary><h2> First Phase </h2></summary>
 
 <a href=https://terraria.fandom.com/wiki/King_Slime>
-<img align=center height=100% src=https://static.wikia.nocookie.net/terraria_gamepedia/images/9/93/King_Slime.gif/revision/latest>
+<img align=center src=https://static.wikia.nocookie.net/terraria_gamepedia/images/9/93/King_Slime.gif/revision/latest>
 </a>
 
 &nbsp;
@@ -51,9 +51,6 @@
 
 </details>
 
-&nbsp;  
-&nbsp;  
-
 ## Summon Instructions
 
 Use a 
@@ -87,7 +84,7 @@ Use a
 <summary><h2> First Phase </h2></summary>
 
 <a href=https://terraria.fandom.com/wiki/Eye_of_Cthulhu>
-<img align=center width=27% src=https://static.wikia.nocookie.net/terraria_gamepedia/images/7/70/Eye_of_Cthulhu_%28Phase_1%29.gif/revision/latest>
+<img align=center src=https://static.wikia.nocookie.net/terraria_gamepedia/images/7/70/Eye_of_Cthulhu_%28Phase_1%29.gif/revision/latest>
 </a>
 
 &nbsp;
@@ -126,7 +123,7 @@ Use a
 <summary><h2> Second Phase </h2></summary>
 
 <a href=https://terraria.fandom.com/wiki/Eye_of_Cthulhu>
-<img align=center width=26% src=https://static.wikia.nocookie.net/terraria_gamepedia/images/0/06/Eye_of_Cthulhu_%28Second_Phase%29.gif/revision/latest>
+<img align=center src=https://static.wikia.nocookie.net/terraria_gamepedia/images/0/06/Eye_of_Cthulhu_%28Second_Phase%29.gif/revision/latest>
 </a>
 
 &nbsp;
