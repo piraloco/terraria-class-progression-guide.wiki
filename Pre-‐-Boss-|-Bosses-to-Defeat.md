@@ -4,18 +4,23 @@
 
 
 
-
 # King Slime
-
-<img align=center width=45% src=https://static.wikia.nocookie.net/terraria_gamepedia/images/9/93/King_Slime.gif/revision/latest>
-
-&nbsp;
-
 <h3> 
   <img align=center width=4% src=https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/79accc3e-efa7-431b-a08b-2592df752bb6>
   <q> <i> The lord of all things slimy </i> </q> 
   <img align=center width=4% src=https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/79accc3e-efa7-431b-a08b-2592df752bb6>
 </h3>
+
+<details open>
+<summary><h2> First Phase </h2></summary>
+
+<a href=https://terraria.fandom.com/wiki/King_Slime>
+<img align=center width=45% src=https://static.wikia.nocookie.net/terraria_gamepedia/images/9/93/King_Slime.gif/revision/latest>
+</a>
+
+&nbsp;
+
+
 
 ![]()
 
@@ -46,6 +51,11 @@
   </tr>
 </table>
 
+</details>
+
+&nbsp;  
+&nbsp;  
+
 ## Summon Instructions
 
 Use a 
@@ -53,11 +63,20 @@ Use a
 <img align=center width=2% src=https://static.wikia.nocookie.net/terraria_gamepedia/images/8/8b/Slime_Crown.png/revision/latest></a> **Slime Crown** anywhere, at any time.
 
 
-
-
 <!-- ================================================================================================================================================ -->
 <!-- ========================================================= E Y E   O F   C T H U L H U ========================================================== -->
 <!-- ================================================================================================================================================ -->
+
+&nbsp;  
+&nbsp;  
+&nbsp;  
+&nbsp;  
+&nbsp;  
+&nbsp;  
+&nbsp;  
+&nbsp;  
+&nbsp;  
+&nbsp;  
 
 # Eye of Cthulhu
 
@@ -72,7 +91,9 @@ Use a
 <details open>
 <summary><h2> First Phase </h2></summary>
 
+<a href=https://terraria.fandom.com/wiki/Eye_of_Cthulhu>
 <img align=center width=27% src=https://static.wikia.nocookie.net/terraria_gamepedia/images/7/70/Eye_of_Cthulhu_%28Phase_1%29.gif/revision/latest>
+</a>
 
 &nbsp;
 
@@ -109,7 +130,9 @@ Use a
 <details>
 <summary><h2> Second Phase </h2></summary>
 
+<a href=https://terraria.fandom.com/wiki/Eye_of_Cthulhu>
 <img align=center width=26% src=https://static.wikia.nocookie.net/terraria_gamepedia/images/0/06/Eye_of_Cthulhu_%28Second_Phase%29.gif/revision/latest>
+</a>
 
 &nbsp;
 
@@ -141,3 +164,10 @@ Use a
 </table>
 
 </details>
+
+
+## Summon Instructions
+
+Use a 
+<a href=https://terraria.fandom.com/wiki/Suspicious_Looking_Eye> 
+<img align=center width=2% src=https://static.wikia.nocookie.net/terraria_gamepedia/images/2/24/Suspicious_Looking_Eye.png/revision/latest></a> **Suspicious Looking Eye** anywhere, at night.
