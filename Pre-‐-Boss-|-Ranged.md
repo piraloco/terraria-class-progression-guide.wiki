@@ -2,21 +2,21 @@
   <tr>
     <th align=left>- Index -</th>
   </tr>
-  <tr>
-    <td> 
-      <ul>  
-        <li>
-          <a href=https://github.com/piraloco/terraria-class-progression-guide/wiki/Pre-‐-Boss-%7C-Ranged#weapons> <b> Weapons </b> </a>
-        </li>
-      </ul> 
-    </td>
+  <tr> 
+    <td><ul><li>
+      <a href=https://github.com/piraloco/terraria-class-progression-guide/wiki/Pre-‐-Boss-%7C-Ranged#weapons> <b> Weapons </b> </a>
+    </li>
+    <li>
+      <a href=https://github.com/piraloco/terraria-class-progression-guide/wiki/Pre-‐-Boss-%7C-Ranged#ammunition> <b> Ammunition </b> </a>
+    </li>
+    <li>
+      <a href=https://github.com/piraloco/terraria-class-progression-guide/wiki/Pre-‐-Boss-%7C-Ranged#armor> <b> Armor</b> </a>
+    </li>
+    <li>
+      <a href=https://github.com/piraloco/terraria-class-progression-guide/wiki/Pre-‐-Boss-%7C-Ranged#potions> <b> Potions</b> </a>
+    </td></ul></li>
   </tr>
 </table>
-
-1. [Weapons](https://github.com/piraloco/terraria-class-progression-guide/wiki/Pre-‐-Boss-%7C-Ranged#weapons)
-2. [Ammunition](https://github.com/piraloco/terraria-class-progression-guide/wiki/Pre-‐-Boss-%7C-Ranged#ammunition)
-3. [Armor](https://github.com/piraloco/terraria-class-progression-guide/wiki/Pre-‐-Boss-%7C-Ranged#armor)
-4. [Potions](https://github.com/piraloco/terraria-class-progression-guide/wiki/Pre-‐-Boss-%7C-Ranged#potions)
 
 <!-- ================================================================================================================================================ -->
 <!-- ============================================================  W  E  A  P  O  N  S  ============================================================= -->
