@@ -227,7 +227,7 @@ Lead Anvil
   * `33.3%` _Chance_
   * _It's either really hot or really cold. Either way it REALLY hurts_
 
-> https://terraria.fandom.com/wiki/Frostburn Arrow
+> https://terraria.fandom.com/wiki/Frostburn_Arrow
 
 ![]()
 
@@ -282,7 +282,6 @@ Lead Anvil
 
 ## Jester's Arrow __★__
 
-![]()
 
 ### Crafting
 
@@ -291,7 +290,6 @@ Lead Anvil
 
   `@` By Hand
 
-![]()
 
 ### Statistics
 
@@ -317,7 +315,6 @@ Lead Anvil
 
 ## Musket Ball
 
-![]()
 
 ### Obtaining
 
@@ -327,7 +324,6 @@ Lead Anvil
 
 * <img align=center height=30 src=https://static.wikia.nocookie.net/terraria_gamepedia/images/d/d2/Crimson_Heart_%28placed%29.png/revision/latest> **Crimson Heart** (20%)
 
-![]()
 
 ### Statistics
 
@@ -353,7 +349,6 @@ Lead Anvil
 
 ## Silver Bullet __★__
 
-![]()
 
 ### Obtaining
 
@@ -364,7 +359,6 @@ Lead Anvil
 * `70x` <img align=center height=20 src=https://static.wikia.nocookie.net/terraria_gamepedia/images/f/f2/Musket_Ball.png/revision/latest> Musket Ball  
   `1x` <img align=center height=20 src=https://static.wikia.nocookie.net/terraria_gamepedia/images/9/94/Silver_Bar.png/revision/latest> Silver Bar
 
-![]()
 
 ### Statistics
 
@@ -390,7 +384,6 @@ Lead Anvil
 
 ## Tungsten Bullet __★__
 
-![]()
 
 ### Obtaining
 
@@ -401,7 +394,6 @@ Lead Anvil
 * `70x` <img align=center height=20 src=https://static.wikia.nocookie.net/terraria_gamepedia/images/f/f2/Musket_Ball.png/revision/latest> Musket Ball  
   `1x` <img align=center height=20 src=https://static.wikia.nocookie.net/terraria_gamepedia/images/f/f3/Tungsten_Bar.png/revision/latest> Tungsten Bar
 
-![]()
 
 ### Statistics
 
@@ -511,7 +503,6 @@ Lead Anvil
 <!-- ================================================================================================================================================ -->
 # Potions
 
-![]()
 <!-- ============================================================================================================== A R C H E R Y   P O T I O N ===== -->
 
 <img align=left height=50 src=https://static.wikia.nocookie.net/terraria_gamepedia/images/9/9f/Archery_Potion.png/revision/latest>
