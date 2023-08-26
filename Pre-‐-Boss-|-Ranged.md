@@ -19,6 +19,7 @@
 
 ## Gold Bow
 
+
 ### Crafting
 
 * `7x` <a href=https://terraria.fandom.com/wiki/Gold_Bar>
@@ -41,6 +42,8 @@ Lead Anvil
 * `Average`
 
 <a href=https://terraria.fandom.com/wiki/Gold_Bow> <img width=400 align=center src=https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/2d7f2e69-4305-4eac-8249-b41b59519c2d> </a>
+
+> https://terraria.fandom.com/wiki/Gold_Bow
 
 ![]()
 
@@ -79,6 +82,8 @@ Lead Anvil
 
 <a href=https://terraria.fandom.com/wiki/Platinum_Bow> <img width=400 align=center src=https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/498ea89b-c70a-41bd-a9c0-b9052e49a229> </a>
 
+> https://terraria.fandom.com/wiki/Platinum_Bow
+
 ![]()
 
 ***
@@ -110,6 +115,8 @@ Lead Anvil
 
 <a href=https://terraria.fandom.com/wiki/Blood_Rain_Bow> <img width=400 align=center src=https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/edb4caf8-b2fb-41ac-8e45-64dc2c6e19eb> </a>
 
+> https://terraria.fandom.com/wiki/Blood_Rain_Bow
+
 ![]()
 
 ***
@@ -138,6 +145,8 @@ Lead Anvil
 * `Very Fast`
 
 <a href=https://terraria.fandom.com/wiki/Snowball_Cannon> <img width=400 align=center src=https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/6b048156-46e5-422d-bef0-14ab139288d3> </a>
+
+> https://terraria.fandom.com/wiki/Snowball_Cannon
 
 ![]()
 
@@ -169,6 +178,8 @@ Lead Anvil
 
 <a href=https://terraria.fandom.com/wiki/Snowball_Cannon> <img width=400 align=center src=https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/e1629224-e366-4bd0-a83a-2d12db825c4e> </a>
 
+> https://terraria.fandom.com/wiki/Minishark
+
 ![]()  
 ![]()  
 ![]()  
@@ -191,6 +202,7 @@ Lead Anvil
 
 
 <!-- ======================================================================================================== F R O S T   B U R N   A R R O W   ===== -->
+
 
 <img align=left height=50 src=https://static.wikia.nocookie.net/terraria_gamepedia/images/a/ad/Frostburn_Arrow.png/revision/latest>
 
@@ -215,6 +227,7 @@ Lead Anvil
   * `33.3%` _Chance_
   * _It's either really hot or really cold. Either way it REALLY hurts_
 
+> https://terraria.fandom.com/wiki/Frostburn Arrow
 
 ![]()
 
@@ -253,6 +266,8 @@ Lead Anvil
 * `7` Damage
 * `3.75` Velocity
 
+> https://terraria.fandom.com/wiki/Unholy_Arrow
+
 ***
 
 ![]()
@@ -283,6 +298,8 @@ Lead Anvil
 * `10` Damage
 * `2x` Velocity
 * Not affected by gravity and has unlimited piercing
+
+> https://terraria.fandom.com/wiki/Jester%27s_Arrow
 
 ![]()
 
@@ -317,6 +334,8 @@ Lead Anvil
 * `7` Damage
 * `4` Base Velocity
 * `2x` Velocity Multiplier
+
+> https://terraria.fandom.com/wiki/Musket_Ball
 
 ![]()
 
@@ -353,6 +372,8 @@ Lead Anvil
 * `4.5` Base Velocity
 * `2x` Velocity Multiplier
 
+> https://terraria.fandom.com/wiki/Silver_Bullet
+
 ![]()
 
 ***
@@ -387,6 +408,8 @@ Lead Anvil
 * `9` Damage
 * `4.5` Base Velocity
 * `2x` Velocity Multiplier
+
+> https://terraria.fandom.com/wiki/Tungsten_Bullet
 
 ![]()
 
@@ -467,7 +490,7 @@ Lead Anvil
 
 * `+20%` Chance to not consume ammo
 
-
+> https://terraria.fandom.com/wiki/Fossil_Armor
 
 ***
 
@@ -513,3 +536,5 @@ Placed Bottle
 * `10%` Increased ranged damage
 * `20%` Increased arrow speed
 * `8 min` Duration
+
+> https://terraria.fandom.com/wiki/Archery_Potion
