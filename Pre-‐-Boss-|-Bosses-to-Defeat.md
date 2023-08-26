@@ -69,15 +69,14 @@ Use a
 
 &nbsp;
 
-## First Phase
+<details open>
+<summary><h2> First Phase </h2></summary>
 
 <img align=center width=27% src=https://static.wikia.nocookie.net/terraria_gamepedia/images/7/70/Eye_of_Cthulhu_%28Phase_1%29.gif/revision/latest>
 
-<img align=right width=26% src=https://static.wikia.nocookie.net/terraria_gamepedia/images/0/06/Eye_of_Cthulhu_%28Second_Phase%29.gif/revision/latest>
-
 &nbsp;
 
-<table align=left>
+<table>
   <tr>
     <th> Attribute </th>
     <th> Classic </th>
@@ -104,8 +103,17 @@ Use a
   </tr>
 </table>
 
+</details>
 
-<table align=right>
+
+<details>
+<summary><h2> Second Phase </h2></summary>
+
+<img align=center width=26% src=https://static.wikia.nocookie.net/terraria_gamepedia/images/0/06/Eye_of_Cthulhu_%28Second_Phase%29.gif/revision/latest>
+
+&nbsp;
+
+<table>
   <tr>
     <th> Attribute </th>
     <th> Classic </th>
@@ -131,3 +139,5 @@ Use a
     <td> 0 </td>
   </tr>
 </table>
+
+</details>
