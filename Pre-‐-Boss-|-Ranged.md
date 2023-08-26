@@ -1,4 +1,17 @@
-# Index
+<table>
+  <tr>
+    <th align=left>- Index -</th>
+  </tr>
+  <tr>
+    <td> 
+      <ul>  
+        <li>
+          <a href=https://github.com/piraloco/terraria-class-progression-guide/wiki/Pre-‐-Boss-%7C-Ranged#weapons> <b> Weapons </b> </a>
+        </li>
+      </ul> 
+    </td>
+  </tr>
+</table>
 
 1. [Weapons](https://github.com/piraloco/terraria-class-progression-guide/wiki/Pre-‐-Boss-%7C-Ranged#weapons)
 2. [Ammunition](https://github.com/piraloco/terraria-class-progression-guide/wiki/Pre-‐-Boss-%7C-Ranged#ammunition)
@@ -20,7 +33,8 @@
 ## Gold Bow
 
 
-### Crafting
+<details>
+<summary><b>Crafting</b></summary>
 
 * `7x` <a href=https://terraria.fandom.com/wiki/Gold_Bar>
 <img align=center src=https://static.wikia.nocookie.net/terraria_gamepedia/images/4/4e/Gold_Bar.png/revision/latest> </a>
@@ -33,15 +47,26 @@ Iron Anvil
 <img align=center src=https://static.wikia.nocookie.net/terraria_gamepedia/images/3/32/Lead_Anvil.png/revision/latest> </a>
 Lead Anvil
 
-### Statistics
+</details>
 
-* `11` _Ranged damage_
-* `26` _Damage per Second_
-* `4%` _Critical Strike chance_
-* `6.6` _Velocity_
+<details>
+<summary><b>Statistics</b></summary>
+
+* `11` Ranged damage
+
+* `26` Damage per Second
+
+* `4%` Critical Strike chance
+
+* `6.6` Velocity
+
 * `Average`
 
+</details>
+
 <a href=https://terraria.fandom.com/wiki/Gold_Bow> <img width=400 align=center src=https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/2d7f2e69-4305-4eac-8249-b41b59519c2d> </a>
+
+
 
 > https://terraria.fandom.com/wiki/Gold_Bow
 
@@ -63,8 +88,7 @@ Lead Anvil
 
 * `7x` <a href=https://terraria.fandom.com/wiki/Platinum_Bar>
 <img align=center src=https://static.wikia.nocookie.net/terraria_gamepedia/images/d/d2/Platinum_Bar.png/revision/latest> </a>
-Platinum Bar
-
+Platinum Bar.  
   `@` <a href=https://terraria.fandom.com/wiki/Iron_Anvil>
 <img align=center src=https://static.wikia.nocookie.net/terraria_gamepedia/images/c/c3/Iron_Anvil.png/revision/latest> </a>
 Iron Anvil
@@ -74,10 +98,10 @@ Lead Anvil
 
 ### Statistics
 
-* `13` _Ranged damage_
-* `32` _Damage per Second_
-* `4%` _Critical Strike chance_
-* `6.6` _Velocity_
+* `13` Ranged damage
+* `32` Damage per Second
+* `4%` Critical Strike chance
+* `6.6` Velocity
 * `Fast`
 
 <a href=https://terraria.fandom.com/wiki/Platinum_Bow> <img width=400 align=center src=https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/498ea89b-c70a-41bd-a9c0-b9052e49a229> </a>
