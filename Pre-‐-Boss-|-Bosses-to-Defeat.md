@@ -72,46 +72,19 @@ Use a
 
 &nbsp;
 
-  **Damage**: 40 
+  **Damage**: 15 
 <img align=center src=https://static.wikia.nocookie.net/terraria_gamepedia/images/5/50/Classic_mode_icon.png/revision/latest> 
-/ 64 
+/ 30
 <img align=center src=https://static.wikia.nocookie.net/terraria_gamepedia/images/2/26/Expert_mode_icon.png/revision/latest> 
-/ 96 
+/ 45
 <img align=center src=https://static.wikia.nocookie.net/terraria_gamepedia/images/1/19/Master_mode_icon.png/revision/latest>  
-  **Health Points**: 2000 
+  **Health Points**: 2800 
 <img align=center src=https://static.wikia.nocookie.net/terraria_gamepedia/images/5/50/Classic_mode_icon.png/revision/latest> 
-/ 2800 
+/ 3640
 <img align=center src=https://static.wikia.nocookie.net/terraria_gamepedia/images/2/26/Expert_mode_icon.png/revision/latest> 
-/ 3570 
+/ 4641
 <img align=center src=https://static.wikia.nocookie.net/terraria_gamepedia/images/1/19/Master_mode_icon.png/revision/latest>  
-  **Defense**: 10
-
-<table>
-  <tr>
-    <th> Attribute </th>
-    <th> Classic </th>
-    <th> Expert </th>
-    <th> Master </th>
-  </tr>
-  <tr>
-    <th> Damage </th>
-    <td> 15 </th>
-    <td> 30 </th>
-    <td> 45 </th>
-  </tr>
-  <tr>
-    <th> Max Life </th>
-    <td> 2800 </td>
-    <td> 3640 </td>
-    <td> 4641 </td>
-  </tr>
-  <tr>
-    <th> Defense </th>
-    <td> 12 </td>
-    <td> 12 </td>
-    <td> 12 </td>
-  </tr>
-</table>
+  **Defense**: 12
 
 </details>
 
@@ -125,38 +98,19 @@ Use a
 
 &nbsp;
 
-<table>
-  <tr>
-    <th> Attribute </th>
-    <th> Classic </th>
-    <th> Expert </th>
-    <th> Master </th>
-  </tr>
-  <tr>
-    <th> Damage </th>
-    <td> 23 </th>
-    <td> 36 </th>
-    <td> 54 </th>
-  </tr>
-  <tr>
-    <th> Damage <sub> when less than 145 <img  Health </sub> </th>
-    <td> 23 </th>
-    <td> 40 </th>
-    <td> 60 </th>
-  </tr>
-  <tr>
-    <th> Max Life </th>
-    <td> 50% </td>
-    <td> 65% </td>
-    <td> 65% </td>
-  </tr>
-  <tr>
-    <th> Defense </th>
-    <td> 0 </td>
-    <td> 0 </td>
-    <td> 0 </td>
-  </tr>
-</table>
+  **Damage**: 23 
+<img align=center src=https://static.wikia.nocookie.net/terraria_gamepedia/images/5/50/Classic_mode_icon.png/revision/latest> 
+/ 36 <sub> (40 when below 145 Health) </sub>
+<img align=center src=https://static.wikia.nocookie.net/terraria_gamepedia/images/2/26/Expert_mode_icon.png/revision/latest> 
+/ 54 <sub> (60 when below 185 Health) </sub>
+<img align=center src=https://static.wikia.nocookie.net/terraria_gamepedia/images/1/19/Master_mode_icon.png/revision/latest>  
+  **Health Points**: 50%
+<img align=center src=https://static.wikia.nocookie.net/terraria_gamepedia/images/5/50/Classic_mode_icon.png/revision/latest> 
+/ 65%
+<img align=center src=https://static.wikia.nocookie.net/terraria_gamepedia/images/2/26/Expert_mode_icon.png/revision/latest> 
+/ 65%
+<img align=center src=https://static.wikia.nocookie.net/terraria_gamepedia/images/1/19/Master_mode_icon.png/revision/latest>  
+  **Defense**:0
 
 </details>
 
