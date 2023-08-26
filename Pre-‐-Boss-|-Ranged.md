@@ -1,3 +1,7 @@
+
+
+<button>Search</button>
+
 <table>
   <tr>
     <th align=left>- Index -</th>
@@ -33,8 +37,7 @@
 ## Gold Bow
 
 
-<details>
-<summary><b>Crafting</b></summary>
+### __Crafting__
 
 * `7x` <a href=https://terraria.fandom.com/wiki/Gold_Bar>
 <img align=center src=https://static.wikia.nocookie.net/terraria_gamepedia/images/4/4e/Gold_Bar.png/revision/latest> </a>
@@ -47,22 +50,14 @@ Iron Anvil
 <img align=center src=https://static.wikia.nocookie.net/terraria_gamepedia/images/3/32/Lead_Anvil.png/revision/latest> </a>
 Lead Anvil
 
-</details>
-
-<details>
-<summary><b>Statistics</b></summary>
+### __Statistics__
 
 * `11` Ranged damage
-
 * `26` Damage per Second
-
 * `4%` Critical Strike chance
-
 * `6.6` Velocity
-
 * `Average`
 
-</details>
 
 <a href=https://terraria.fandom.com/wiki/Gold_Bow> <img width=400 align=center src=https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/2d7f2e69-4305-4eac-8249-b41b59519c2d> </a>
 
@@ -88,7 +83,8 @@ Lead Anvil
 
 * `7x` <a href=https://terraria.fandom.com/wiki/Platinum_Bar>
 <img align=center src=https://static.wikia.nocookie.net/terraria_gamepedia/images/d/d2/Platinum_Bar.png/revision/latest> </a>
-Platinum Bar.  
+Platinum Bar
+ 
   `@` <a href=https://terraria.fandom.com/wiki/Iron_Anvil>
 <img align=center src=https://static.wikia.nocookie.net/terraria_gamepedia/images/c/c3/Iron_Anvil.png/revision/latest> </a>
 Iron Anvil
