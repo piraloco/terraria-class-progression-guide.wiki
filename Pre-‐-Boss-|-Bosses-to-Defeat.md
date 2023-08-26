@@ -5,11 +5,9 @@
 
 
 # King Slime
-<h3> 
-  <img align=center width=4% src=https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/79accc3e-efa7-431b-a08b-2592df752bb6>
-  <q> <i> The lord of all things slimy </i> </q> 
-  <img align=center width=4% src=https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/79accc3e-efa7-431b-a08b-2592df752bb6>
-</h3>
+
+<img align=left height=4% src=https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/79accc3e-efa7-431b-a08b-2592df752bb6>
+<h3> <q> <i> The lord of all things slimy </i> </q> </h3>
 
 <details open>
 <summary><h2> First Phase </h2></summary>
@@ -80,11 +78,8 @@ Use a
 
 # Eye of Cthulhu
 
-<h3> 
-  <img align=center width=4% src=https://static.wikia.nocookie.net/terraria_gamepedia/images/a/a1/Eye_of_Cthulhu_Trophy.png/revision/latest>
-  <q> <i> You feel an evil presence wathing you... </i> </q> 
-  <img align=center width=4% src=https://static.wikia.nocookie.net/terraria_gamepedia/images/a/a1/Eye_of_Cthulhu_Trophy.png/revision/latest>
-</h3>
+<img align=left height=4% src=https://static.wikia.nocookie.net/terraria_gamepedia/images/a/a1/Eye_of_Cthulhu_Trophy.png/revision/latest>
+<h3> <q> <i> You feel an evil presence watching you... </i> </q> </h3>
 
 &nbsp;
 
