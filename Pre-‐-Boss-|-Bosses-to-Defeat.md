@@ -18,10 +18,6 @@
 
 &nbsp;
 
-
-
-![]()
-
 ### Statistics
 
   **Damage**: 40 
@@ -29,15 +25,13 @@
 / 64 
 <img align=center src=https://static.wikia.nocookie.net/terraria_gamepedia/images/2/26/Expert_mode_icon.png/revision/latest> 
 / 96 
-<img align=center src=https://static.wikia.nocookie.net/terraria_gamepedia/images/1/19/Master_mode_icon.png/revision/latest>
-
+<img align=center src=https://static.wikia.nocookie.net/terraria_gamepedia/images/1/19/Master_mode_icon.png/revision/latest>  
   **Health Points**: 2000 
 <img align=center src=https://static.wikia.nocookie.net/terraria_gamepedia/images/5/50/Classic_mode_icon.png/revision/latest> 
 / 2800 
 <img align=center src=https://static.wikia.nocookie.net/terraria_gamepedia/images/2/26/Expert_mode_icon.png/revision/latest> 
 / 3570 
-<img align=center src=https://static.wikia.nocookie.net/terraria_gamepedia/images/1/19/Master_mode_icon.png/revision/latest>
-
+<img align=center src=https://static.wikia.nocookie.net/terraria_gamepedia/images/1/19/Master_mode_icon.png/revision/latest>  
   **Defense**: 10
 
 </details>
@@ -69,8 +63,6 @@ Use a
 <img align=left height=4% src=https://static.wikia.nocookie.net/terraria_gamepedia/images/a/a1/Eye_of_Cthulhu_Trophy.png/revision/latest>
 <h3> <q> <i> You feel an evil presence watching you... </i> </q> </h3>
 
-&nbsp;
-
 <details open>
 <summary><h2> First Phase </h2></summary>
 
@@ -79,6 +71,20 @@ Use a
 </a>
 
 &nbsp;
+
+  **Damage**: 40 
+<img align=center src=https://static.wikia.nocookie.net/terraria_gamepedia/images/5/50/Classic_mode_icon.png/revision/latest> 
+/ 64 
+<img align=center src=https://static.wikia.nocookie.net/terraria_gamepedia/images/2/26/Expert_mode_icon.png/revision/latest> 
+/ 96 
+<img align=center src=https://static.wikia.nocookie.net/terraria_gamepedia/images/1/19/Master_mode_icon.png/revision/latest>  
+  **Health Points**: 2000 
+<img align=center src=https://static.wikia.nocookie.net/terraria_gamepedia/images/5/50/Classic_mode_icon.png/revision/latest> 
+/ 2800 
+<img align=center src=https://static.wikia.nocookie.net/terraria_gamepedia/images/2/26/Expert_mode_icon.png/revision/latest> 
+/ 3570 
+<img align=center src=https://static.wikia.nocookie.net/terraria_gamepedia/images/1/19/Master_mode_icon.png/revision/latest>  
+  **Defense**: 10
 
 <table>
   <tr>
