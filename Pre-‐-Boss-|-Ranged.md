@@ -13,12 +13,6 @@
 
 ![]()
 
-***
-
-![]()
-
-
-
 <!-- ======================================================================================================================   G O L D   B O W   ===== -->
 
 <a href=https://terraria.fandom.com/wiki/Gold_Bow> <img align=left height=50 src=https://static.wikia.nocookie.net/terraria_gamepedia/images/f/ff/Gold_Bow.png/revision/latest> </a>
@@ -190,13 +184,7 @@ Lead Anvil
 <!-- ========================================================  A  M  M  U  N  I  T  I  O  N  ======================================================== -->
 <!-- ================================================================================================================================================ -->
 
-***
-
 # Ammunition
-
-![]()
-
-***
 
 ![]()
 
@@ -416,8 +404,6 @@ Lead Anvil
 ![]()  
 ![]()  
 
-***
-
 <!-- ================================================================================================================================================ -->
 <!-- ===========================================================  A  R  M  O  R  ==================================================================== -->
 <!-- ================================================================================================================================================ -->
@@ -432,16 +418,56 @@ Lead Anvil
 
 ### Crafting
 
-* <img align=center width=3% src=https://static.wikia.nocookie.net/terraria_gamepedia/images/6/69/Fossil_Helmet.png/revision/latest>
+* <img align=center width src=https://static.wikia.nocookie.net/terraria_gamepedia/images/6/69/Fossil_Helmet.png/revision/latest>
   Fossil Helmet
 
   * `15x` <img align=center width=2% src=https://static.wikia.nocookie.net/terraria_gamepedia/images/e/e1/Sturdy_Fossil.png/revision/latest>
     Sturdy Fossil
-  * `@` <img align=center width=2% src=https://static.wikia.nocookie.net/terraria_gamepedia/images/c/c3/Iron_Anvil.png/revision/latest>
-    Iron Anvil / <img align=center width=2% src=https://static.wikia.nocookie.net/terraria_gamepedia/images/3/32/Lead_Anvil.png/revision/latest> Lead Anvil
+  * `@` <img align=center height=2% src=https://static.wikia.nocookie.net/terraria_gamepedia/images/c/c3/Iron_Anvil.png/revision/latest>
+    Iron Anvil / <img align=center height=2% src=https://static.wikia.nocookie.net/terraria_gamepedia/images/3/32/Lead_Anvil.png/revision/latest> Lead Anvil  
+
+* <img align=center width src=https://static.wikia.nocookie.net/terraria_gamepedia/images/1/14/Fossil_Plate.png/revision/latest>
+  Fossil Plate
+
+  * `25x` <img align=center width=2% src=https://static.wikia.nocookie.net/terraria_gamepedia/images/e/e1/Sturdy_Fossil.png/revision/latest>
+    Sturdy Fossil
+  * `@` <img align=center height=2% src=https://static.wikia.nocookie.net/terraria_gamepedia/images/c/c3/Iron_Anvil.png/revision/latest>
+    Iron Anvil / <img align=center height=2% src=https://static.wikia.nocookie.net/terraria_gamepedia/images/3/32/Lead_Anvil.png/revision/latest> Lead Anvil  
+
+* <img align=center width src=https://static.wikia.nocookie.net/terraria_gamepedia/images/6/6a/Fossil_Greaves.png/revision/latest>
+  Fossil Greaves
+
+  * `15x` <img align=center width=2% src=https://static.wikia.nocookie.net/terraria_gamepedia/images/e/e1/Sturdy_Fossil.png/revision/latest>
+    Sturdy Fossil
+  * `@` <img align=center height=2% src=https://static.wikia.nocookie.net/terraria_gamepedia/images/c/c3/Iron_Anvil.png/revision/latest>
+    Iron Anvil / <img align=center height=2% src=https://static.wikia.nocookie.net/terraria_gamepedia/images/3/32/Lead_Anvil.png/revision/latest> Lead Anvil  
+
+### Individual Statistics
+
+* <img align=center width src=https://static.wikia.nocookie.net/terraria_gamepedia/images/6/69/Fossil_Helmet.png/revision/latest>
+  Fossil Helmet
+
+  * `4` Defense
+  * `+4%` Ranged critical strike chance
+
+* <img align=center width src=https://static.wikia.nocookie.net/terraria_gamepedia/images/1/14/Fossil_Plate.png/revision/latest>
+  Fossil Plate
+
+  * `5` Defense
+  * `+4%` Ranged critical strike chance
 
 
-![]()
+* <img align=center width src=https://static.wikia.nocookie.net/terraria_gamepedia/images/6/6a/Fossil_Greaves.png/revision/latest>
+  Fossil Greaves
+
+  * `5` Defense
+  * `+4%` Ranged critical strike chance
+
+### Full Set Statistics⠀
+
+* `+20%` Chance to not consume ammo
+
+
 
 ***
 
@@ -456,15 +482,11 @@ Lead Anvil
 ![]()  
 ![]()  
 ![]()  
-
-***
 
 <!-- ================================================================================================================================================ -->
 <!-- ==========================================================  P  O  T  I  O  N  S  =============================================================== -->
 <!-- ================================================================================================================================================ -->
 # Potions
-
-***
 
 ![]()
 <!-- ============================================================================================================== A R C H E R Y   P O T I O N ===== -->
