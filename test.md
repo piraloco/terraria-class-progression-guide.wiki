@@ -1,7 +1,17 @@
-<table>
-  <tr>
-    <th width=20%> one </th>
-    <th width=60%> two </th>
-    <th width=20%> three </th>
-  </tr>
-<table>
+<table width=80%>
+      <tr height=100>
+          <th>Header 1</th>
+          <th>Header 2</th>
+          <th>Header 3</th>
+      </tr>
+      <tr>
+          <td>Data 1A</td>
+          <td>Data 2A</td>
+          <td>Data 3A</td>
+      </tr>
+      <tr>
+          <td>Data 1B</td>
+          <td>Data 2B</td>
+          <td>Data 3B</td>
+      </tr>
+</table>
