@@ -1,8 +1,8 @@
 <table width=80%>
       <tr height=100>
-          <td width=500>Header 1</td>
-          <td>Header 2</td>
-          <td>Header 3</td>
+          <td width=20%>Header 1</td>
+          <td width=30%>Header 2</td>
+          <td width=40%>Header 3</td>
       </tr>
       <tr>
           <td>Data 1A</td>
