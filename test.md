@@ -1,6 +1,6 @@
 <table width=80%>
       <tr height=100>
-          <th width=500>Header 1</th>
+          <td width=500>Header 1</td>
           <th>Header 2</th>
           <th>Header 3</th>
       </tr>
