@@ -1,5 +1,5 @@
 <table width=80%>
-      <tr height=100>
+      <tr>
           <td width=20%>Header 1</td>
           <td width=60%>Header 2</td>
           <td width=20%>Header 3</td>
