@@ -8,14 +8,14 @@
   
 <table>
         <tr>
-            <th>Class</th>
-            <th>Weapons</th>
-            <th>Accessories</th>
-            <th>Armor</th>
-            <th>Support</th>
+            <th width=10%>Class</th>
+            <th width=20%>Weapons</th>
+            <th width=20%>Accessories</th>
+            <th width=20%>Armor</th>
+            <th width=20%>Support</th>
         </tr>
         <tr>
-            <td>Melee</td>
+            <td align=center>Melee</td>
             <!-- WEAPONS --> 
             <td>
 <!---->
@@ -198,7 +198,12 @@
 <!--------------->
 <!--ACCESSORIES-->
 <!--------------->
-            <td> </td>
+            <td>
+<!---->
+            <div align=center>
+              <b> [N / A] </b>
+            </div>
+            </td>
             <td>
 <!--------->
 <!--ARMOR-->
