@@ -18,8 +18,8 @@
     </thead>
     <tbody>
         <tr>
-            <td>Melee<br>
-                <img src="https://static.wikia.nocookie.net/terraria_gamepedia/images/1/11/Gold_Broadsword.png" alt="Melee Weapon" width="50">
+            <td>Melee<!--
+                --><img src="https://static.wikia.nocookie.net/terraria_gamepedia/images/1/11/Gold_Broadsword.png" alt="Melee Weapon" width="50">
             </td>
             <td></td>
             <td></td>
