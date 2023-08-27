@@ -8,11 +8,11 @@
   
 <table>
         <tr>
-            <th>Class</th>
-            <th width=30%>Weapons</th>
-            <th width=20%>Accessories</th>
-            <th width=20%>Armor</th>
-            <th width=20%>Support</th>
+            <td width=4%>Class</th>
+            <td width=24%>Weapons</th>
+            <td width=24%>Accessories</th>
+            <td width=24%>Armor</th>
+            <td width=24%>Support</th>
         </tr>
         <tr>
             <td align=center>Melee</td>
