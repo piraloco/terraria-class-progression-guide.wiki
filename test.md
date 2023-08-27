@@ -1,17 +1,16 @@
 <table width=80%>
       <tr>
-          <td width=33%>Header 1</td>
-          <td width=33%>Header 2</td>
-          <td width=33%>Header 3</td>
+          <td width=4%>Class</td>
+          <td width=24%>Weapons</td>
+          <td width=24%>Armor</td>
+          <td width=24%>Accessories</td>
+          <td width=24%>Support</td>
       </tr>
       <tr>
           <td>Data 1A</td>
           <td>Data 2A</td>
           <td>Data 3A</td>
-      </tr>
-      <tr>
-          <td>Data 1B</td>
-          <td>Data 2B</td>
-          <td>Data 3B</td>
+          <td>Data 3A</td>
+          <td>Data 3A</td>
       </tr>
 </table>
