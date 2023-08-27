@@ -12,12 +12,16 @@
             <th>Weapons</th>
             <th>Accessories</th>
             <th>Armor</th>
-            <th>Buffs</th>
+            <th>Support</th>
         </tr>
         <tr>
             <td>Melee</td>
             <!-- WEAPONS --> 
             <td>
+              <!---->
+              <div align=center>
+                <h2> Swords </h2>
+              </div>
               <!---->
               <div align=center> <a href=https://terraria.fandom.com/wiki/Gold_Broadsword>
                 <img align=center src=https://static.wikia.nocookie.net/terraria_gamepedia/images/1/11/Gold_Broadsword.png>
@@ -36,7 +40,7 @@
               <!---->
               <div align=center> <a href=https://terraria.fandom.com/wiki/Katana>
                 <img align=center src=https://static.wikia.nocookie.net/terraria_gamepedia/images/e/e9/Katana.png/revision/latest>
-                <b> Katana </b>
+                <b> Katana* </b>
               </a> </div>
               <!---->
               <div align=center> <a href=https://terraria.fandom.com/wiki/Ice_Blade>
@@ -46,7 +50,7 @@
               <!---->
               <div align=center> <a href=https://terraria.fandom.com/wiki/Enchanted_Sword_Shrine>
                 <img align=center src=https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/c8bb937d-8ad2-4ddc-9760-be021fcad43f>
-                <b> Any Enchanted Sword </b>
+                <b> Any Enchanted Sword* </b>
               </a> </div>
               <!---->
               <div align=center> <a href=https://terraria.fandom.com/wiki/Starfury>
@@ -66,8 +70,12 @@
               <!---->
               <div align=center> <a href=https://terraria.fandom.com/wiki/Blade_of_Grass>
                 <img align=center src=https://static.wikia.nocookie.net/terraria_gamepedia/images/8/85/Blade_of_Grass.png/revision/latest>
-                <b> Blade of Grass </b>
+                <b> Blade of Grass ★ </b>
               </a> </div>
+              <!---->
+              <div align=center>
+                <b> <h2> Yoyos </h2> </b>
+              </div>
               <!---->
               <div align=center> <a href=https://terraria.fandom.com/wiki/Rally>
                 <img align=center src=https://static.wikia.nocookie.net/terraria_gamepedia/images/0/07/Rally.png/revision/latest>
@@ -89,6 +97,10 @@
                 <b> Artery </b>
               </a> </div>
               <!---->
+              <div align=center>
+                <b> <h2> Spears </h2> </b>
+              </div>
+              <!---->
               <div align=center> <a href=https://terraria.fandom.com/wiki/Spear>
                 <img align=center src=https://static.wikia.nocookie.net/terraria_gamepedia/images/4/4f/Spear.png/revision/latest>
                 <b> Spear </b>
@@ -104,9 +116,57 @@
                 <b> Storm Spear </b>
               </a> </div>
               <!---->
-              <div align=center> <a href=https://terraria.fandom.com/wiki/Storm_Spear>
+              <div align=center> <a href=https://terraria.fandom.com/wiki/Swordfish>
                 <img align=center src=https://static.wikia.nocookie.net/terraria_gamepedia/images/f/f7/Swordfish.png/revision/latest>
-                <b> Storm Spear </b>
+                <b> Swordfish </b>
+              </a> </div>
+              <!---->
+              <div align=center> <a href=https://terraria.fandom.com/wiki/The_Rotted_Fork>
+                <img align=center src=https://static.wikia.nocookie.net/terraria_gamepedia/images/d/d7/The_Rotted_Fork.png/revision/latest>
+                <b> The Rotted Fork </b>
+              </a> </div>
+              <!---->
+              <div align=center>
+                <b> <h2> Boomerangs </h2> </b>
+              </div>
+              <!---->
+              <div align=center> <a href=https://terraria.fandom.com/wiki/Enchanted_Boomerang>
+                <img align=center src=https://static.wikia.nocookie.net/terraria_gamepedia/images/0/05/Enchanted_Boomerang.png/revision/latest>
+                <b> Enchanted Boomerang </b>
+              </a> </div>
+              <!---->
+              <div align=center> <a href=https://terraria.fandom.com/wiki/Shroomerang>
+                <img align=center src=https://static.wikia.nocookie.net/terraria_gamepedia/images/2/27/Shroomerang.png/revision/latest>
+                <b> Shroomerang </b>
+              </a> </div>
+              <!---->
+              <div align=center> <a href=https://terraria.fandom.com/wiki/Ice_Boomerang>
+                <img align=center src=https://static.wikia.nocookie.net/terraria_gamepedia/images/1/14/Ice_Boomerang.png/revision/latest>
+                <b> Ice Boomerang </b>
+              </a> </div>
+              <!---->
+              <div align=center> <a href=https://terraria.fandom.com/wiki/Trimarang>
+                <img align=center src=https://static.wikia.nocookie.net/terraria_gamepedia/images/e/e0/Trimarang.png/revision/latest>
+                <b> Trimarang </b>
+              </a> </div>
+              <!---->
+              <div align=center> <a href=https://terraria.fandom.com/wiki/Thorn_Chakram>
+                <img align=center src=https://static.wikia.nocookie.net/terraria_gamepedia/images/e/e8/Thorn_Chakram.png/revision/latest>
+                <b> Thorn Chakram </b>
+              </a> </div>
+              <!---->
+              <div align=center>
+                <b> <h2> Flails</h2> </b>
+              </div>
+              <!---->
+              <div align=center> <a href=https://terraria.fandom.com/wiki/Flaming_Mace>
+                <img align=center src=https://static.wikia.nocookie.net/terraria_gamepedia/images/e/ea/Flaming_Mace.png/revision/latest>
+                <b> Flaming Mace </b>
+              </a> </div>
+              <!---->
+              <div align=center> <a href=https://terraria.fandom.com/wiki/Ball_O%27_Hurt>
+                <img align=center src=https://static.wikia.nocookie.net/terraria_gamepedia/images/7/72/Ball_O%27_Hurt.png/revision/latest>
+                <b> Ball O' Hurt </b>
               </a> </div>
               <!---->
             </td>
@@ -138,7 +198,7 @@
                 </a> </div>
               <!---->
             </td>
-            <!-- BUFFS-->
+            <!-- SUPPORT-->
             <td>
               <!---->
                 <div align=center> <a href=https://terraria.fandom.com/wiki/Ancient_Shadow_Armor>
