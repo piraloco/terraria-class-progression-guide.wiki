@@ -7,7 +7,6 @@
 <summary><h2> Pre - Boss </h2></summary>
   
 <table>
-    <thead>
         <tr>
             <th>Class</th>
             <th>Weapons</th>
@@ -15,18 +14,15 @@
             <th>Armor</th>
             <th>Buffs</th>
         </tr>
-    </thead>
-    <tbody>
         <tr>
             <td>Melee<!--
-                --><img src="https://static.wikia.nocookie.net/terraria_gamepedia/images/1/11/Gold_Broadsword.png" alt="Melee Weapon" width="50">
+                --><img align=center src="https://static.wikia.nocookie.net/terraria_gamepedia/images/1/11/Gold_Broadsword.png" alt="Melee Weapon" width="50">
             </td>
             <td></td>
             <td></td>
             <td></td>
             <td></td>
         </tr>
-    </tbody>
 </table>
 
 
