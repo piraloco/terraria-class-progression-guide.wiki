@@ -10,16 +10,15 @@
   Gold Broadsword 
 </h2>
 
-&nbsp;
-
-> Its best modifier is Legendary.
+> <a href=https://terraria.fandom.com/wiki/Gold_Broadsword> Gold Broadsword's Wiki </a>
 
 ### Crafting
 
-* `8x` <img align=center width=30 src=https://static.wikia.nocookie.net/terraria_gamepedia/images/4/4e/Gold_Bar.png/revision/latest>
-  Gold Bar  
-  **@** <img align=center width=30 src=https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/d7a801b7-4a49-4881-9a93-ce6054b2f6ab>
-  Any Iron Anvil
+| Results | Ingredients | Crafting Stations |
+|---------|-------------|-------------------|
+| <img align=center height=30 src=https://static.wikia.nocookie.net/terraria_gamepedia/images/1/11/Gold_Broadsword.png/revision/latest> Gold Broadsword | `8x` <img align=center width=30 src=https://static.wikia.nocookie.net/terraria_gamepedia/images/4/4e/Gold_Bar.png/revision/latest> Gold Bar | <img align=center width=30 src=https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/d7a801b7-4a49-4881-9a93-ce6054b2f6ab> Any Iron Anvil
+
+  
 
 ### Statistics
 
