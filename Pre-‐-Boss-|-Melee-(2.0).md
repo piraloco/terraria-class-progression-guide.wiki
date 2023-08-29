@@ -6,7 +6,7 @@
 <!-- GOLD BROADSWORD -->
 
 <a href=https://terraria.fandom.com/wiki/Gold_Broadsword>
-  <img height=55 src=https://static.wikia.nocookie.net/terraria_gamepedia/images/1/11/Gold_Broadsword.png/revision/latest> 
+  <img align=left height=55 src=https://static.wikia.nocookie.net/terraria_gamepedia/images/1/11/Gold_Broadsword.png/revision/latest> 
 </a>
 
 <h2> Gold Broadsword </h2>
