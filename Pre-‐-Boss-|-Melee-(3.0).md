@@ -5,7 +5,7 @@
 <!-- GOLD BROADSWORD -->
 <!--------------------->
 
-## Gold Broadsword - 692 DP <img align=left width=60px src=https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/771bf393-3721-4616-83bb-d5e3a0a9fb9d>  
+## Gold Broadsword - 692 DP <img align=left width=40px src=https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/771bf393-3721-4616-83bb-d5e3a0a9fb9d>  
 <br>
 
 ### Crafting
@@ -27,7 +27,7 @@ ___
 <!-- PLATINUM BROADSWORD -->
 <!------------------------->
 
-## Platinum Broadsword - 692 DP <img align=left width=60px src=https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/77c6173e-4b49-45ee-8037-3a9c78370b9a>  
+## Platinum Broadsword - 692 DP <img align=left width=40px src=https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/77c6173e-4b49-45ee-8037-3a9c78370b9a>  
 <br>
 
 ### Crafting
@@ -49,7 +49,7 @@ ___
 <!-- ICE BLADE -->
 <!--------------->
 
-## Ice Blade - 1052 DP <img align=left width=60px src=https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/16328239-d7fd-432d-b640-ed4da3157558>  
+## Ice Blade - 1052 DP <img align=left width=40px src=https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/16328239-d7fd-432d-b640-ed4da3157558>  
 <br>
 
 ### Obtaining
@@ -70,7 +70,7 @@ ___
 <!-- STARFURY -->
 <!-------------->
 
-## Starfury - 1652 DP <img align=left width=60px src=https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/c8005375-0e93-423b-9a3a-3b8b3b606c6f>  
+## Starfury - 1652 DP <img align=left width=40px src=https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/c8005375-0e93-423b-9a3a-3b8b3b606c6f>  
 <br>
 
 ### Obtaining
