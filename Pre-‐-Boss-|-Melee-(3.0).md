@@ -1,9 +1,9 @@
 # Weapons
 
 
-<!--------------------->
-<!-- GOLD BROADSWORD -->
-<!--------------------->
+
+
+
 
 ## Gold Broadsword - 126 DP <img align=left width=40px src=https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/771bf393-3721-4616-83bb-d5e3a0a9fb9d>  
 <br>
@@ -23,9 +23,9 @@
 ___
 
 
-<!------------------------->
-<!-- PLATINUM BROADSWORD -->
-<!------------------------->
+
+
+
 
 ## Platinum Broadsword - 126 DP <img align=left width=40px src=https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/77c6173e-4b49-45ee-8037-3a9c78370b9a>  
 <br>
@@ -45,9 +45,9 @@ ___
 ___
 
 
-<!--------------->
-<!-- ICE BLADE -->
-<!--------------->
+
+
+
 
 ## Ice Blade - 206 DP <img align=left width=40px src=https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/16328239-d7fd-432d-b640-ed4da3157558>  
 <br>
@@ -75,9 +75,9 @@ ___
 ___
 
 
-<!-------------->
-<!-- STARFURY -->
-<!-------------->
+
+
+
 
 ## Starfury - 328 DP <img align=left width=40px src=https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/c8005375-0e93-423b-9a3a-3b8b3b606c6f>  
 <br>
@@ -105,9 +105,9 @@ ___
 ___
 
 
-<!-------------------->
-<!-- BLADE OF GRASS -->
-<!-------------------->
+
+
+
 
 ## Blade of Grass - 1347 DP <img align=left width=50px src=https://github.com/piraloco/terraria-class-progression-guide/assets/63376112/4462794b-5efc-4134-ab96-a609a8d0eb4c>  
 <br>
@@ -133,4 +133,76 @@ ___
 * <img align=center src=https://static.wikia.nocookie.net/terraria_gamepedia/images/1/11/Poisoned.png> **Poisoned** - *Slowly losing life*
   * `25%` Chance
   * `7s` Duration
+___
+
+<br>  
+<br>  
+<br>  
+<br>  
+<br>  
+
+
+# Armor
+
+
+
+
+
+
+## Gold Armor - 930 DP <img align=left height=50px src=https://static.wikia.nocookie.net/terraria_gamepedia/images/3/30/Gold_armor.png>  
+<br>
+
+### Crafting
+
+* <img align=center src=https://static.wikia.nocookie.net/terraria_gamepedia/images/5/59/Gold_Helmet.png> **Gold Helmet**
+  * <img align=center src=https://static.wikia.nocookie.net/terraria_gamepedia/images/4/4e/Gold_Bar.png/revision/latest> **Gold Bar** (x 25) <br> 
+    **`at`** <img align=center src=https://static.wikia.nocookie.net/terraria_gamepedia/images/c/c3/Iron_Anvil.png/revision/latest> **Iron Anvil**
+    / <img align=center src=https://static.wikia.nocookie.net/terraria_gamepedia/images/3/32/Lead_Anvil.png/revision/latest> **Lead Anvil**
+
+* <img align=center src=https://static.wikia.nocookie.net/terraria_gamepedia/images/5/55/Gold_Chainmail.png> **Gold Chainmail**
+  * <img align=center src=https://static.wikia.nocookie.net/terraria_gamepedia/images/4/4e/Gold_Bar.png/revision/latest> **Gold Bar** (x 35) <br> 
+    **`at`** <img align=center src=https://static.wikia.nocookie.net/terraria_gamepedia/images/c/c3/Iron_Anvil.png/revision/latest> **Iron Anvil**
+    / <img align=center src=https://static.wikia.nocookie.net/terraria_gamepedia/images/3/32/Lead_Anvil.png/revision/latest> **Lead Anvil**
+
+* <img align=center src=https://static.wikia.nocookie.net/terraria_gamepedia/images/0/08/Gold_Greaves.png> **Gold Greaves**
+  * <img align=center src=https://static.wikia.nocookie.net/terraria_gamepedia/images/4/4e/Gold_Bar.png/revision/latest> **Gold Bar** (x 30) <br> 
+    **`at`** <img align=center src=https://static.wikia.nocookie.net/terraria_gamepedia/images/c/c3/Iron_Anvil.png/revision/latest> **Iron Anvil**
+    / <img align=center src=https://static.wikia.nocookie.net/terraria_gamepedia/images/3/32/Lead_Anvil.png/revision/latest> **Lead Anvil**
+
+### Statistics
+
+* **`16`** Defense
+___
+
+
+
+
+
+
+
+
+
+## Platinum Armor - 930 DP <a href=https://terraria.fandom.com/wiki/Platinum_armor> <img align=left height=50px src=https://static.wikia.nocookie.net/terraria_gamepedia/images/9/94/Platinum_armor.png></a>  
+<br>
+
+### Crafting
+
+* <img align=center src=https://static.wikia.nocookie.net/terraria_gamepedia/images/4/4b/Platinum_Helmet.png> **Platinum Helmet**
+  * <img align=center src=https://static.wikia.nocookie.net/terraria_gamepedia/images/d/d2/Platinum_Bar.png> **Platinum Bar** (x 25) <br> 
+    **`at`** <img align=center src=https://static.wikia.nocookie.net/terraria_gamepedia/images/c/c3/Iron_Anvil.png> **Iron Anvil**
+    / <img align=center src=https://static.wikia.nocookie.net/terraria_gamepedia/images/3/32/Lead_Anvil.png> **Lead Anvil**
+
+* <img align=center src=https://static.wikia.nocookie.net/terraria_gamepedia/images/2/29/Platinum_Chainmail.png> **Platinum Chainmail**
+  * <img align=center src=https://static.wikia.nocookie.net/terraria_gamepedia/images/d/d2/Platinum_Bar.png> **Gold Bar** (x 35) <br> 
+    **`at`** <img align=center src=https://static.wikia.nocookie.net/terraria_gamepedia/images/c/c3/Iron_Anvil.png/revision/latest> **Iron Anvil**
+    / <img align=center src=https://static.wikia.nocookie.net/terraria_gamepedia/images/3/32/Lead_Anvil.png/revision/latest> **Lead Anvil**
+
+* <img align=center src=https://static.wikia.nocookie.net/terraria_gamepedia/images/1/18/Platinum_Greaves.png> **Gold Greaves**
+  * <img align=center src=https://static.wikia.nocookie.net/terraria_gamepedia/images/d/d2/Platinum_Bar.png> **Gold Bar** (x 30) <br> 
+    **`at`** <img align=center src=https://static.wikia.nocookie.net/terraria_gamepedia/images/c/c3/Iron_Anvil.png/revision/latest> **Iron Anvil**
+    / <img align=center src=https://static.wikia.nocookie.net/terraria_gamepedia/images/3/32/Lead_Anvil.png/revision/latest> **Lead Anvil**
+
+### Statistics
+
+* **`20`** Defense
 ___
