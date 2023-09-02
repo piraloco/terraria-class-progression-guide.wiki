@@ -156,6 +156,8 @@
 </tr>
 </table>
 
+<br>
+
 ## Bosses to Defeat
 
 <table>
@@ -319,3 +321,27 @@
 </div>
 </tr>
 </table>
+
+<br>
+
+## Bosses to Defeat
+
+<table>
+  <tr width=80%>
+    <th width=50%> Skeletron </th>
+    <th width=50%> Queen Bee </th>
+  </tr>
+
+  <tr>
+    <td align=center>
+      <a href=https://terraria.fandom.com/wiki/King_Slime>
+      <img align=center src=https://static.wikia.nocookie.net/terraria_gamepedia/images/a/a3/Skeletron_Head.png></a>
+    </td>
+    <td align=center>
+      <a href=https://terraria.fandom.com/wiki/Eye_of_Cthulhu>
+      <img align=center src=https://static.wikia.nocookie.net/terraria_gamepedia/images/6/60/Queen_Bee.gif></a>
+    </td>
+  </tr>
+</table>
+
+<br> <br> <br> <br> <br>
