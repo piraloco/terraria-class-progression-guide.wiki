@@ -2,10 +2,10 @@
 
 <table>
   <tr>
-    <th width=25%> Weapons </th>
-    <th width=25%> Armor </th>
-    <th width=25%> Accessories </th>
-    <th width=25%> Buffs/Potions </th>
+    <th> Weapons </th>
+    <th> Armor </th>
+    <th> Accessories </th>
+    <th> Buffs/Potions </th>
   </tr>
 
 <tr>
